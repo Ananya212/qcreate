@@ -1,0 +1,11 @@
+{
+  "name": "qcreate",
+  "version": "1.0.0",
+  "description": "QuillBot-style Instagram ad image creator using Gemini",
+  "private": true,
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview"
+  }
+}
